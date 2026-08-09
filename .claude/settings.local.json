@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node scripts/validate_palette.js \"#9B85E8,#E8709F,#2FC9A8\" --mode dark --surface \"#0d1017\" --pairs all)",
+      "Bash(apt-get install *)",
+      "Bash(sudo -n apt-get install -y nodejs)",
+      "Bash(sudo -n apt-get update)",
+      "Bash(sudo -n apt-get install -y nodejs npm)",
+      "Bash(node scripts/validate_palette.js \"#3987e5,#d95926,#199e70\" --mode dark --surface \"#0d1017\" --pairs all)",
+      "Bash(python3 -)",
+      "Artifact",
+      "Bash(python3 -c ' *)",
+      "Bash(node --check extracted.js)",
+      "Bash(mkdir -p /workspaces/chip-track/demo)",
+      "Bash(cp /tmp/claude-1000/-workspaces-chip-track/cafe8830-088f-456f-9392-4820ed1eccfd/scratchpad/globe-demo.html /workspaces/chip-track/demo/globe-demo.html)"
+    ]
+  }
+}
